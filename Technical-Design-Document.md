@@ -43,4 +43,6 @@ Progress pemain dapat disimpan pada local storage tetapi progress permainan akan
 Terdapat 2 buah tombol saat pemain membuka permainan yaitu tombol load from local dan load from cloud. Ketika pemain memilih load from local maka akan mengecek terlebih dahulu apakah data di local ada jika tidak ada maka progress memakai nilai default dari game. Sedangkan, jika pemain memilih tombol load from cloud maka mengecek terlebih dahulu apakah data di cloud ada, dan jika tidak ada maka akan mengecek data dari local dangan melakukan pengecekan kembali.
 # 4 Technical Design
 ## 4.1 Class Diagram
+![](https://github.com/Infamous0192/incremental-game-firebase/blob/firebase/class%20diagram.jpeg?raw=true)
 ## 4.2 Activity Diagram
+![](https://github.com/Infamous0192/incremental-game-firebase/blob/firebase/Activity20Diagram.png?raw=true)
