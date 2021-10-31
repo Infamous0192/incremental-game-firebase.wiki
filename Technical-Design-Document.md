@@ -41,8 +41,21 @@ Progress pemain dapat disimpan dan tidak hilang ketika dimainkan kembali.
 Progress pemain dapat disimpan pada local storage tetapi progress permainan akan hilang jika data dari pemain terhapus atau pemain ingin memainkan game ini setelah pernah menghapusnya. Oleh karena itu diperlukan penyimpanan berbasis cloud. Untuk penyimpanan cloud ini, memerlukan bantuan Third Party menggunakan Firebase Storage, sehingga tidak perlu membuat atau menyewa host server sendiri dengan bantuan Firebase Storage.
 ### 3.2.2 Save Mechanic
 Terdapat 2 buah tombol saat pemain membuka permainan yaitu tombol load from local dan load from cloud. Ketika pemain memilih load from local maka akan mengecek terlebih dahulu apakah data di local ada jika tidak ada maka progress memakai nilai default dari game. Sedangkan, jika pemain memilih tombol load from cloud maka mengecek terlebih dahulu apakah data di cloud ada, dan jika tidak ada maka akan mengecek data dari local dangan melakukan pengecekan kembali.
+## 3.3 Achievement
+Pemain mendapatkan achievement setiap kali pemain memenuhi persyaratan.
+### 3.3.1 Solutions
+Untuk memunculkan achievement diperlukan pengecekan setiap kali pemain melakukan upgrade resource. Lalu, mengecek apakah kondisi terpenuhi untuk mendapatkan achievement.
 # 4 Technical Design
 ## 4.1 Class Diagram
-![](https://github.com/Infamous0192/incremental-game-firebase/blob/firebase/class%20diagram.jpeg?raw=true)
+![](https://raw.githubusercontent.com/Infamous0192/incremental-game-firebase/firebase/activity_diagram.jpg)
 ## 4.2 Activity Diagram
 ![](https://github.com/Infamous0192/incremental-game-firebase/blob/firebase/Activity20Diagram.png?raw=true)
+# 5 Administrative Data
+## Firebase
+| Item           | Value                              | Note |
+| -------------- | ---------------------------------- | ---- |
+| Project Name   | Incremental Game                   |      |
+| Project Number | 666786697933                       |      |
+| Project ID     | incremental-game-e76ca             |      |
+| Storage Bucket | incremental-game-e76ca.appspot.com |      |
+# 6 Reusable Codes
