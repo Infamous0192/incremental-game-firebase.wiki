@@ -47,9 +47,9 @@ Pemain mendapatkan achievement setiap kali pemain memenuhi persyaratan.
 Untuk memunculkan achievement diperlukan pengecekan setiap kali pemain melakukan upgrade resource. Lalu, mengecek apakah kondisi terpenuhi untuk mendapatkan achievement.
 # 4 Technical Design
 ## 4.1 Class Diagram
-![](https://raw.githubusercontent.com/Infamous0192/incremental-game-firebase/firebase/activity_diagram.jpg)
+![](https://github.com/Infamous0192/incremental-game-firebase/blob/firebase/class%20diagram.jpeg?raw=true)
 ## 4.2 Activity Diagram
-![](https://github.com/Infamous0192/incremental-game-firebase/blob/firebase/Activity20Diagram.png?raw=true)
+![](https://raw.githubusercontent.com/Infamous0192/incremental-game-firebase/firebase/activity_diagram.jpg)
 # 5 Administrative Data
 ## Firebase
 | Item           | Value                              | Note |
