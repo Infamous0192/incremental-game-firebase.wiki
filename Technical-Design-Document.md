@@ -49,7 +49,7 @@ Untuk memunculkan achievement diperlukan pengecekan setiap kali pemain melakukan
 ## 4.1 Class Diagram
 ![](https://github.com/Infamous0192/incremental-game-firebase/blob/firebase/class%20diagram.jpeg?raw=true)
 ## 4.2 Activity Diagram
-![](https://raw.githubusercontent.com/Infamous0192/incremental-game-firebase/firebase/activity_diagram.jpg)
+![](https://raw.githubusercontent.com/Infamous0192/incremental-game-firebase/firebase/ActivityDiagramIncGameRev2.jpg)
 # 5 Administrative Data
 ## Firebase
 | Item           | Value                              | Note |
